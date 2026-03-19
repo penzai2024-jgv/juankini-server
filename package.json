@@ -1,0 +1,18 @@
+{
+  "name": "juankini-server",
+  "version": "1.0.0",
+  "description": "Bridge server: Telegram ↔ Claude ↔ Chrome Extension",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
